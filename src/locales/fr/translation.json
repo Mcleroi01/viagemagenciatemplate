@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "services": "Services",
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Votre Voyage Commence Ici",
+    "subtitle": "Services de voyage professionnels avec assistance visa, réservation de vols et support 24/7",
+    "cta": "Demander un Devis",
+    "whatsapp": "WhatsApp"
+  },
+  "usp": {
+    "visa": {
+      "title": "Support Visa",
+      "description": "Assistance complète pour le traitement des visas pour toutes les destinations"
+    },
+    "flights": {
+      "title": "Réservation de Vols",
+      "description": "Meilleures offres sur les vols avec options de réservation flexibles"
+    },
+    "documents": {
+      "title": "Aide Documentaire",
+      "description": "Assistance professionnelle avec toute la documentation de voyage"
+    },
+    "support": {
+      "title": "WhatsApp 24/7",
+      "description": "Support 24h/24 via WhatsApp pour votre tranquillité d'esprit"
+    }
+  },
+  "sections": {
+    "featuredRoutes": "Routes Vedettes",
+    "testimonials": "Ce Que Disent Nos Clients",
+    "services": "Nos Services",
+    "contact": "Contactez-nous"
+  },
+  "destinations": {
+    "title": "Explorer les Destinations",
+    "filters": {
+      "from": "De",
+      "to": "Vers",
+      "budget": "Budget",
+      "visa": "Visa Requis",
+      "clear": "Effacer les Filtres"
+    },
+    "priceFrom": "À partir de {{price}}",
+    "duration": "{{days}} jours",
+    "viewDetails": "Voir les Détails"
+  },
+  "services": {
+    "title": "Nos Services",
+    "learnMore": "En Savoir Plus"
+  },
+  "about": {
+    "title": "À Propos de Nous",
+    "mission": "Notre mission est de rendre les voyages accessibles et sans tracas pour tous. Avec des années d'expérience dans l'industrie du voyage, nous fournissons des services complets de l'assistance visa à la réservation de vols.",
+    "team": "Notre Équipe",
+    "certifications": "Certifications et Confiance"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Heures d'Ouverture",
+    "form": {
+      "name": "Nom Complet",
+      "email": "Adresse Email",
+      "phone": "Numéro de Téléphone",
+      "message": "Message",
+      "send": "Envoyer le Message",
+      "success": "Message envoyé avec succès!",
+      "error": "Échec de l'envoi du message. Veuillez réessayer."
+    }
+  },
+  "faq": {
+    "title": "Questions Fréquemment Posées"
+  },
+  "quote": {
+    "title": "Demander un Devis",
+    "steps": {
+      "personal": "Info Personnelle",
+      "travel": "Détails du Voyage",
+      "services": "Services",
+      "review": "Révision"
+    },
+    "form": {
+      "firstName": "Prénom",
+      "lastName": "Nom de Famille",
+      "email": "Email",
+      "phone": "Téléphone",
+      "countryFrom": "Pays de Départ",
+      "countryTo": "Pays de Destination",
+      "startDate": "Date de Début",
+      "endDate": "Date de Fin",
+      "budget": "Gamme de Budget",
+      "services": "Services Nécessaires",
+      "notes": "Notes Supplémentaires",
+      "submit": "Soumettre la Demande de Devis",
+      "next": "Suivant",
+      "previous": "Précédent"
+    },
+    "success": {
+      "title": "Demande de Devis Soumise!",
+      "message": "Votre code de référence est: {{refCode}}",
+      "description": "Nous vous contacterons dans les 24 heures avec un devis détaillé."
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose s'est mal passé",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "no": "Non"
+  }
+}

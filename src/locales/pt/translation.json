@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Início",
+    "destinations": "Destinos",
+    "services": "Serviços",
+    "about": "Sobre",
+    "contact": "Contacto",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "A Sua Viagem Começa Aqui",
+    "subtitle": "Serviços profissionais de viagem com assistência de visto, reserva de voos e suporte 24/7",
+    "cta": "Pedir Orçamento",
+    "whatsapp": "WhatsApp"
+  },
+  "usp": {
+    "visa": {
+      "title": "Apoio de Visto",
+      "description": "Assistência completa no processamento de vistos para todos os destinos"
+    },
+    "flights": {
+      "title": "Reserva de Voos",
+      "description": "Melhores ofertas em voos com opções de reserva flexíveis"
+    },
+    "documents": {
+      "title": "Ajuda Documental",
+      "description": "Assistência profissional com toda a documentação de viagem"
+    },
+    "support": {
+      "title": "WhatsApp 24/7",
+      "description": "Suporte 24 horas via WhatsApp para sua tranquilidade"
+    }
+  },
+  "sections": {
+    "featuredRoutes": "Rotas em Destaque",
+    "testimonials": "O Que Dizem os Nossos Clientes",
+    "services": "Nossos Serviços",
+    "contact": "Entre em Contacto"
+  },
+  "destinations": {
+    "title": "Explorar Destinos",
+    "filters": {
+      "from": "De",
+      "to": "Para",
+      "budget": "Orçamento",
+      "visa": "Visto Necessário",
+      "clear": "Limpar Filtros"
+    },
+    "priceFrom": "A partir de {{price}}",
+    "duration": "{{days}} dias",
+    "viewDetails": "Ver Detalhes"
+  },
+  "services": {
+    "title": "Nossos Serviços",
+    "learnMore": "Saber Mais"
+  },
+  "about": {
+    "title": "Sobre Nós",
+    "mission": "Nossa missão é tornar as viagens acessíveis e sem complicações para todos. Com anos de experiência na indústria de viagens, fornecemos serviços abrangentes desde assistência de visto até reserva de voos.",
+    "team": "Nossa Equipe",
+    "certifications": "Certificações e Confiança"
+  },
+  "contact": {
+    "title": "Contacte-nos",
+    "address": "Endereço",
+    "phone": "Telefone",
+    "email": "Email",
+    "hours": "Horário de Funcionamento",
+    "form": {
+      "name": "Nome Completo",
+      "email": "Endereço de Email",
+      "phone": "Número de Telefone",
+      "message": "Mensagem",
+      "send": "Enviar Mensagem",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Falha ao enviar mensagem. Tente novamente."
+    }
+  },
+  "faq": {
+    "title": "Perguntas Frequentes"
+  },
+  "quote": {
+    "title": "Pedir Orçamento",
+    "steps": {
+      "personal": "Info Pessoal",
+      "travel": "Detalhes da Viagem",
+      "services": "Serviços",
+      "review": "Revisar"
+    },
+    "form": {
+      "firstName": "Primeiro Nome",
+      "lastName": "Último Nome",
+      "email": "Email",
+      "phone": "Telefone",
+      "countryFrom": "País de Origem",
+      "countryTo": "País de Destino",
+      "startDate": "Data de Início",
+      "endDate": "Data de Fim",
+      "budget": "Faixa de Orçamento",
+      "services": "Serviços Necessários",
+      "notes": "Notas Adicionais",
+      "submit": "Enviar Pedido de Orçamento",
+      "next": "Próximo",
+      "previous": "Anterior"
+    },
+    "success": {
+      "title": "Pedido de Orçamento Enviado!",
+      "message": "Seu código de referência é: {{refCode}}",
+      "description": "Entraremos em contacto em 24 horas com um orçamento detalhado."
+    }
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Algo deu errado",
+    "retry": "Tentar Novamente",
+    "close": "Fechar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "yes": "Sim",
+    "no": "Não"
+  }
+}
